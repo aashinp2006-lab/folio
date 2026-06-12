@@ -19,8 +19,8 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run the bot
-        run: pip install -r requirements.txt
+      - name: Install libraries
+        run: pip install -r folio/requirements.txt
 
       - name: Run the bot
         run: python folio/bot.py
