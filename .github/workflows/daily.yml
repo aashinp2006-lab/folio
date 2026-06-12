@@ -19,11 +19,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install libraries
+      - name: Run the bot
         run: pip install -r requirements.txt
 
       - name: Run the bot
-        run: python bot.py
+        run: python folio/bot.py
 
       - name: Save file as artifact
         uses: actions/upload-artifact@v4
